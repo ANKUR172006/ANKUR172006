@@ -1,16 +1,34 @@
-## Hi there 👋
+💫 About Me:
 
-<!--
-**ANKUR172006/ANKUR172006** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🔭 CURRENTLY WORKING ON MAKING AN ANIMATION BASED 3D WEBSITE<br>👯 READY TO COLLABORATION for Anime page <br>🤝 I’m looking for help with my projects <br>🌱 Current learning Back-end Development <br>💬 ASK ME ABOUT ANYTHING <br>⚡ CREATING😄
 
-Here are some ideas to get you started:
+🌐 Socials:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+ [](https://linkedin.com/in/ANKUR BISHYER) 
+
+💻 Tech Stack:
+
+              
+
+📊 GitHub Stats:
+
+<br/>
+<br/>
+
+
+🏆 GitHub Trophies
+
+
+
+✍️ Random Dev Quote
+
+
+
+🔝 Top Contributed Repo
+
+
+
+
+---
+
+
