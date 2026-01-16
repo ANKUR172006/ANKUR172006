@@ -4,7 +4,7 @@
 
 🌐 Socials:
 
- [](https://linkedin.com/in/ANKUR BISHYER) 
+ https://www.linkedin.com/in/ankur-bishyer-354447371?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app
 
 💻 Tech Stack:
 
